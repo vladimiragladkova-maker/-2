@@ -1,0 +1,35 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    setlocale(0, "");
+    cout << "Введите время года" << endl;
+    cout << "[1] Лето" << endl;
+    cout << "[2] Осень" << endl;
+    cout << "[3] Зима" << endl;
+    cout << "[4] Весна" << endl;
+    cout << "Введите значение: ";
+    int number;
+    cin >> number;
+    if (number == 1)
+    {
+        cout << "Сейчас лето, можно сходить поплавать.";
+    }
+    if (number == 2)
+    {
+        cout << "Сейчас осень, следует одеться тепло и взять с собой зонт.";
+    }
+    if (number == 3)
+    {
+        cout << "Сейчас зима, обязательно наденьте шапки и теплые шубы.";
+    }
+    if (number == 4)
+    {
+        cout << "Сейчас весна, оденьтесь полегче и любуйтесь цветущей черемухой.";
+    }
+    else if (number>4 or number<1)
+    {
+        cout << "Неверный номер";
+    }
+    return 0;
+}
